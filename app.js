@@ -38,6 +38,7 @@ document.querySelectorAll(".nav-link").forEach(n => n.addEventListener("click", 
             }
 
             document.querySelectorAll('.gallery-main img').forEach(img => {
+                if (img.closest('.webdesign-link')) return;
                 img.style.cursor = 'zoom-in';
                 img.addEventListener('click', () => openImageModal(img.src, img.alt || 'Gallery image'));
             });

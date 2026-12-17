@@ -584,6 +584,52 @@ body > :has(+ .footer) {
     transform: scale(1.05); 
 }
 
+/* /////////////////////////////////////Web Design Section Styling////////////////////////////////////////////////////////////// */
+.webdesign {
+    margin: 0 auto 50px;
+    padding: 0 1rem 2rem;
+}
+
+.webdesign-link {
+    display: block;
+    width: min(100%, 500px);
+    margin: 0 auto;
+    border-radius: 0%;
+}
+
+.webdesign-icon {
+    display: block;
+    position: relative;
+}
+
+.webdesign-icon-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10%;
+}
+
+.gallery-main .webdesign-link img {
+    cursor: pointer;
+}
+
+.webdesign-icon-glow {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.webdesign-link:hover .webdesign-icon-glow,
+.webdesign-link:focus-visible .webdesign-icon-glow {
+    opacity: 1;
+}
+
+.webdesign-link:focus-visible {
+    outline: 3px solid #00ffc8;
+    outline-offset: 6px;
+}
+
 @media screen and (max-width: 1024px) {
     .advertisement-image {
         flex: 1 1 calc(25% - 1.5rem);
